@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>VEE TWO ENTERPRISES</title>
+<style>
+body{font-family:Arial, sans-serif;margin:0;background:#f5f5f5;color:#333}
+header{background:#111;color:#fff;padding:20px;text-align:center}
+nav{background:#222;padding:10px;text-align:center}
+nav a{color:#fff;margin:0 15px;text-decoration:none;font-weight:bold}
+section{padding:40px 20px;max-width:1000px;margin:auto;background:#fff;margin-top:20px;border-radius:8px}
+section img{width:100%;height:auto;border-radius:8px;margin-top:15px}
+footer{background:#111;color:#fff;text-align:center;padding:20px;margin-top:30px}
+.button{display:inline-block;background:#000;color:#fff;padding:10px 20px;border-radius:5px;text-decoration:none;margin-top:10px}
+</style>
+</head>
+<body>
+<header>
+<h1>VEE TWO ENTERPRISES</h1>
+<p>Your Trusted Business Partner</p>
+</header>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+<section id="home">
+    <h2>Welcome</h2>
+    <p>Welcome to VEE TWO ENTERPRISES. We provide the groundwork for tomorrow’s infrastructure. Specializing in professional soil mining and comprehensive earthworks, we combine technical expertise with heavy-duty capability. Our team is dedicated to preparing every site with absolute precision, ensuring that every project starts on a solid and reliable foundation. From resource extraction to site grading, we move the earth to make your vision a reality.</p>
+    <img src="https://via.placeholder.com/1000x400?text=Soil+Mining" alt="Soil Mining Image">
+    <a class="button" href="#contact">Contact Us</a>
+</section>
+<section id="about">
+    <h2>About Us</h2>
+    <p>VEE TWO ENTERPRISES is a leader in Soil Mining, Earthworks, and Construction Services. Based on a legacy of quality and a commitment to heavy-industry excellence, we provide the essential groundwork that keeps projects moving forward. From site preparation to structural builds, we deliver the strength and stability your vision requires.</p>
+    <img src="https://via.placeholder.com/1000x400?text=Earthworks" alt="Earthworks Image">
+</section>
+<section id="services">
+    <h2>Our Services</h2>
+    <ul>
+        <li>Soil Mining</li>
+        <li>All types of earthworks</li>
+        <li>Construction</li>
+        <li>Customer Support</li>
+    </ul>
+</section>
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: veetwoenterprisesclt@email.com</p>
+    <p>Phone: +91 93875 26340</p>
+    <p>Location: Kozhikode, India</p>
+</section>
+<footer>
+    <p>© 2026 VEE TWO ENTERPRISES. All rights reserved.</p>
+</footer>
+</body>
+</html>
